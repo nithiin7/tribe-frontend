@@ -1,8 +1,5 @@
-import { useEffect, useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { useMediaQuery } from 'react-responsive';
-import createPersistedState from 'use-persisted-state';
-
-const useColorSchemeState = createPersistedState('colorScheme');
 
 export function useColorScheme() {
 	const systemPrefersDark = useMediaQuery(
@@ -12,7 +9,22 @@ export function useColorScheme() {
 		undefined
 	);
 
-	const [isDark, setIsDark] = useColorSchemeState();
+	const [isDark, setIsDark] = useState<boolean | undefined>(() => {
+		if (typeof window !== 'undefined') {
+			const stored = localStorage.getItem('colorScheme');
+			if (stored !== null) {
+				return stored === 'true';
+			}
+		}
+		return undefined;
+	});
+
+	useEffect(() => {
+		if (typeof window !== 'undefined' && isDark !== undefined) {
+			localStorage.setItem('colorScheme', isDark.toString());
+		}
+	}, [isDark]);
+
 	const value = useMemo(
 		() => (isDark === undefined ? !!systemPrefersDark : isDark),
 		[isDark, systemPrefersDark]
