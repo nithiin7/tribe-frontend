@@ -1,0 +1,22 @@
+@import 'src/styles/shared/_variables';
+@import 'src/styles/shared/_mixins';
+
+.Notice {
+	:global {
+		padding: 25px;
+		.Notice__header {
+			display: flex;
+			flex-direction: row;
+			justify-content: space-between;
+			h2 {
+				font-weight: 600;
+				font-size: 28px;
+			}
+			h5 {
+				margin-top: 6px;
+				font-size: 14px;
+				color: var(--font-color);
+			}
+		}
+	}
+}

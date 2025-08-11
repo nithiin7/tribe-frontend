@@ -1,0 +1,35 @@
+@use 'src/styles/shared/mixins' as *;
+@use 'src/styles/shared/variables' as *;
+
+.StatisticsCards {
+	:global {
+		padding: 25px;
+		border: 1px solid var(--color-secondary);
+		background-color: var(--color-secondary);
+		border-radius: 12px;
+		margin-bottom: 40px;
+		display: flex;
+		flex-direction: row;
+		gap: 30px;
+		align-items: center;
+		justify-content: center;
+		width: 250px;
+		flex-wrap: wrap;
+		i {
+			font-size: 40px;
+		}
+		h2 {
+			font-size: 16px;
+			color: var(--font-color);
+		}
+		span {
+			font-size: 40px;
+			font-weight: 600;
+		}
+	}
+}
+
+.StatisticsCards__default {
+	:global {
+	}
+}

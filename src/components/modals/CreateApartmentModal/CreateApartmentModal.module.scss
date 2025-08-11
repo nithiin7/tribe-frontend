@@ -1,0 +1,22 @@
+@use 'src/styles/shared/mixins' as *;
+@use 'src/styles/shared/variables' as *;
+
+.CreateApartmentModal {
+	:global {
+		.CreateApartment__row {
+			display: flex;
+			flex-direction: row;
+			gap: 12px;
+			min-width: 500px;
+			max-width: 500px;
+		}
+		.CreateApartment__button {
+			margin-top: 10px;
+		}
+	}
+}
+
+.CreateApartmentModal__default {
+	:global {
+	}
+}

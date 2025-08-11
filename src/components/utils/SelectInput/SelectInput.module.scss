@@ -1,0 +1,50 @@
+@import 'src/styles/shared/_variables';
+@import 'src/styles/shared/_mixins';
+
+.SelectInput {
+	:global {
+		z-index: 999;
+		width: 100%;
+		.form-item {
+			label {
+				font-weight: 500;
+				font-size: 14px;
+				line-height: 20px;
+				display: block;
+				margin-bottom: 6px;
+				color: var(--color-black);
+			}
+			.l-select {
+				position: relative;
+				select {
+					font-weight: 400;
+					font-size: 16px;
+					line-height: 24px;
+					padding: 12px 10px;
+					outline: none;
+					border-radius: 2px;
+					width: 100%;
+					-webkit-appearance: none;
+					cursor: pointer;
+					&::placeholder {
+						color: $placeholderColor;
+					}
+				}
+			}
+		}
+		.input-text__errors {
+			height: 20px;
+			overflow: hidden;
+			.form-errors {
+				display: block;
+				color: red;
+				font-size: 12px;
+			}
+		}
+	}
+}
+
+.SelectInput__default {
+	:global {
+	}
+}

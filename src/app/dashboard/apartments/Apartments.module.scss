@@ -1,0 +1,51 @@
+@import 'src/styles/shared/_variables';
+@import 'src/styles/shared/_mixins';
+
+.Apartments {
+	:global {
+		padding: 20px;
+		.Apartment__statistics {
+			display: flex;
+			flex-direction: row;
+			gap: 20px;
+			justify-content: space-between;
+		}
+		.Apartments__create {
+			display: flex;
+			justify-content: flex-end;
+			margin-bottom: 20px;
+			width: 100%;
+		}
+		.Table__Details {
+			cursor: pointer;
+			text-align: center;
+			background: transparent;
+			color: var(--font-color);
+			border: 1.5px solid var(--font-color);
+			width: 50px;
+			border-radius: 5px;
+			padding: 2px;
+			transition: all ease-in 0.2s;
+			&:hover {
+				background-color: var(--color-white);
+				color: var(--color-black);
+				border: 1.5px solid var(--color-black);
+			}
+		}
+		.Table__Status {
+			border-radius: 10px;
+			text-align: center;
+			padding: 3px;
+			&--occupied {
+				width: 75px;
+				background-color: #e4f5f5;
+				color: #3f999a;
+			}
+			&--unoccupied {
+				width: 85px;
+				background-color: #fff0e2;
+				color: #de924b;
+			}
+		}
+	}
+}

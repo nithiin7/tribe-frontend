@@ -1,0 +1,58 @@
+@use 'src/styles/shared/mixins' as *;
+@use 'src/styles/shared/variables' as *;
+
+.ChatWindow {
+	:global {
+		display: flex;
+		flex-direction: row;
+		width: 100%;
+		.Chats__list {
+			background-color: var(--color-primary);
+			height: 100vh;
+			padding: 15px;
+		}
+		.Chats__window {
+			width: 100%;
+			background-color: var(--color-secondary);
+		}
+		.Chats__search {
+			display: flex;
+			flex-direction: row;
+			gap: 10px;
+			button {
+				cursor: pointer;
+				border: none;
+				background: transparent;
+				text-align: center;
+				i {
+					font-size: 20px;
+				}
+			}
+		}
+		.Chats__welcome {
+			height: 100%;
+			width: 100%;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+			padding: 10px;
+			i {
+				font-size: 30px;
+			}
+			h1 {
+				font-size: 24px;
+			}
+			.Chats__content {
+				font-size: 14px;
+				color: var(--font-color);
+				font-weight: 500;
+			}
+		}
+	}
+}
+
+.ChatWindow__default {
+	:global {
+	}
+}

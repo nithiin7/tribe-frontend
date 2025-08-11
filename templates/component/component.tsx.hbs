@@ -1,0 +1,16 @@
+import styles from './{{pascalCase name}}.module.scss';
+
+interface Props {
+	className?: string,
+	variant?: string
+}
+
+const {{pascalCase name}} = (props: Props) => {
+  const { className, variant } = props;
+  return (
+    <div className={`${styles.{{pascalCase name}} } ${styles[`{{pascalCase name}}__${variant}`]} ${className}`}>
+    </div>
+  );
+};
+
+export default {{pascalCase name}};

@@ -1,0 +1,25 @@
+@use 'src/styles/shared/mixins' as *;
+@use 'src/styles/shared/variables' as *;
+
+.ApartmentDetailsCard {
+	:global {
+		border-bottom: 0.5px solid var(--font-color);
+		.DetailsCard__header {
+			margin-top: 15px;
+			font-size: 12px;
+			color: var(--font-color);
+			font-weight: 600;
+		}
+		.DetailsCard__content {
+			font-size: 20px;
+			font-weight: 600;
+			margin-bottom: 15px;
+			margin-top: 3px;
+		}
+	}
+}
+
+.ApartmentDetailsCard__default {
+	:global {
+	}
+}

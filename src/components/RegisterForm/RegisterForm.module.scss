@@ -1,0 +1,21 @@
+@use 'src/styles/shared/mixins' as *;
+@use 'src/styles/shared/variables' as *;
+
+.RegisterForm {
+	width: 100%;
+	:global {
+		.RegisterForm__button {
+			margin-top: 20px;
+		}
+		.RegisterForm__column {
+			display: flex;
+			flex-direction: row;
+			gap: 30px;
+		}
+	}
+}
+
+.RegisterForm__default {
+	:global {
+	}
+}

@@ -1,0 +1,89 @@
+@import 'src/styles/shared/_variables';
+@import 'src/styles/shared/_mixins';
+
+.TextInput {
+	width: 100%;
+	:global {
+		color: var(--color-black);
+		position: relative;
+		label {
+			font-weight: 500;
+			font-size: 14px;
+			line-height: 20px;
+			display: block;
+			margin-bottom: 6px;
+		}
+		input {
+			font-family: $fontRoboto;
+			font-weight: 400;
+			font-size: 16px;
+			line-height: 24px;
+			padding: 12px 10px;
+			background-color: $bgForm;
+			color: $colorForm;
+			outline: none;
+			border: none;
+			border-radius: 2px;
+			width: 100%;
+			&::placeholder {
+				color: $placeholderColor;
+				font-size: 14px;
+			}
+		}
+		.input-text__errors {
+			height: 20px;
+			overflow: hidden;
+			.form-errors {
+				display: block;
+				color: red;
+				font-size: 12px;
+			}
+		}
+	}
+}
+
+.TextInput__curved {
+	width: 100%;
+	:global {
+		color: var(--color-black);
+		position: relative;
+		label {
+			font-weight: 500;
+			font-size: 14px;
+			line-height: 20px;
+			display: block;
+			margin-bottom: 6px;
+		}
+		input {
+			font-family: $fontRoboto;
+			font-weight: 400;
+			font-size: 16px;
+			line-height: 24px;
+			padding: 12px 16px;
+			background-color: $bgForm;
+			color: $colorForm;
+			outline: none;
+			border: none;
+			border-radius: 20px;
+			width: 100%;
+			&::placeholder {
+				color: $placeholderColor;
+				font-size: 14px;
+			}
+		}
+		.input-text__errors {
+			height: 20px;
+			overflow: hidden;
+			.form-errors {
+				display: block;
+				color: red;
+				font-size: 12px;
+			}
+		}
+	}
+}
+
+.TextInput__default {
+	:global {
+	}
+}

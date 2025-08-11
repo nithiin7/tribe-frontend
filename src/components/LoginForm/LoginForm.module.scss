@@ -1,0 +1,16 @@
+@use 'src/styles/shared/mixins' as *;
+@use 'src/styles/shared/variables' as *;
+
+.LoginForm {
+	:global {
+		width: 100%;
+		.LoginForm__button {
+			margin-top: 20px;
+		}
+	}
+}
+
+.LoginForm__default {
+	:global {
+	}
+}

@@ -1,0 +1,191 @@
+@use 'src/styles/shared/mixins' as *;
+@use 'src/styles/shared/variables' as *;
+
+.ChatMessaging {
+	position: relative;
+	:global {
+		.ChatMessaging__navbar {
+			margin: 10px;
+			display: flex;
+			flex-direction: row;
+			gap: 20px;
+			text-align: center;
+			border-bottom: 2px solid var(--color-primary);
+			.ChatMessaging__image {
+				margin-bottom: 8px;
+				img {
+					border-radius: 100%;
+					height: 60px;
+					width: 60px;
+				}
+			}
+			.ChatMessaging__details {
+				font-weight: 600;
+				font-size: 16px;
+				display: flex;
+				flex-direction: column;
+				align-items: flex-start;
+				margin-top: 10px;
+				h3 {
+					font-weight: 600;
+				}
+				span {
+					font-weight: 400;
+					font-size: 12px;
+					display: inline-block;
+				}
+			}
+		}
+		.ChatMessaging__chats {
+			width: 100%;
+			padding: 12px;
+			min-height: calc(100vh - 167px);
+			max-height: calc(100vh - 167px);
+			overflow: auto;
+			&::-webkit-scrollbar-track {
+				-webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.1);
+				border-radius: 10px;
+				background-color: #f5f5f5;
+			}
+
+			&::-webkit-scrollbar {
+				width: 12px;
+				background-color: #f5f5f5;
+			}
+
+			&::-webkit-scrollbar-thumb {
+				border-radius: 10px;
+				-webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+				background-color: var(--font-color);
+			}
+			.Chat__user {
+				max-width: 50%;
+				.User__Message {
+					border-radius: 0px 15px 15px 15px;
+					background-color: var(--color-primary);
+					padding: 16px 12px;
+					font-family: $fontRoboto;
+					margin-top: 10px;
+					font-weight: 500;
+					width: fit-content;
+				}
+				.User__Time {
+					font-size: 12px;
+					margin-top: 4px;
+					color: var(--font-color);
+				}
+			}
+			.Chat__receiver {
+				display: flex;
+				justify-content: flex-end;
+				width: 100%;
+				.Receiver__Container {
+					display: flex;
+					flex-direction: column;
+					max-width: 50%;
+				}
+				.Receiver__Message {
+					margin-top: 10px;
+					background-color: #3a9dd8;
+					color: var(--color-white);
+					border-radius: 15px 0px 15px 15px;
+					padding: 16px 12px;
+					font-family: $fontRoboto;
+					width: fit-content;
+					align-self: flex-end;
+				}
+				.Receiver__Time {
+					display: flex;
+					justify-content: flex-end;
+					color: var(--font-color);
+					font-size: 12px;
+					margin-top: 4px;
+				}
+			}
+		}
+		.ChatMessaging__toolbar {
+			bottom: 0;
+			padding: 5px 10px;
+			background-color: var(--color-secondary);
+			.ChatMessaging__input {
+				display: flex;
+				flex-direction: row;
+				gap: 10px;
+				margin-bottom: 15px;
+				background: var(--color-secondary);
+				.color__picker {
+					position: absolute;
+					bottom: 80px;
+					right: 100px;
+				}
+				.ChatMessaging__mic {
+					font-size: 24px;
+					color: var(--font-color);
+					cursor: pointer;
+					display: flex;
+					justify-content: center;
+					align-items: center;
+					text-align: center;
+				}
+				.ChatMessaging__emoji {
+					display: flex;
+					justify-content: center;
+					align-self: center;
+					text-align: center;
+					height: 100%;
+					i {
+						font-size: 24px;
+						cursor: pointer;
+						color: var(--font-color);
+					}
+				}
+				input {
+					font-family: $fontRoboto;
+					font-weight: 400;
+					font-size: 16px;
+					line-height: 24px;
+					padding: 12px 16px;
+					background-color: $bgForm;
+					color: $colorForm;
+					outline: none;
+					border: none;
+					border-radius: 20px;
+					width: 100%;
+					&::placeholder {
+						color: $placeholderColor;
+						font-size: 14px;
+					}
+				}
+				.ChatMessaging__button {
+					cursor: pointer;
+					border: none;
+					background-color: #3a9dd8;
+					transition: all ease-in 0.1s;
+					height: fit-content;
+					padding: 1rem 1.25rem;
+					border-radius: 18px;
+					font-family: $fontRoboto;
+					font-weight: 600;
+					color: $colorSecondary;
+					&:hover {
+						background-color: var(--color-primary);
+						color: var(--color-black);
+					}
+					&--disabled {
+						background-color: var(--font-color);
+						&:hover {
+							background-color: var(--font-color);
+							color: var(--color-white);
+							cursor: not-allowed;
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+.ChatMessaging__default {
+	:global {
+	}
+}

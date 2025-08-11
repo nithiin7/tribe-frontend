@@ -1,0 +1,54 @@
+{
+	"env": {
+		"browser": true,
+		"es2021": true
+	},
+	"parser": "@typescript-eslint/parser",
+	"extends": [
+		"next",
+		"plugin:react/recommended",
+		"plugin:@next/next/recommended",
+		"eslint:recommended",
+		"plugin:@typescript-eslint/recommended",
+		"prettier",
+		"plugin:storybook/recommended"
+	],
+	"parserOptions": {
+		"ecmaFeatures": {
+			"jsx": true
+		},
+		"ecmaVersion": "latest",
+		"sourceType": "module"
+	},
+	"plugins": ["react", "prettier"],
+	"rules": {
+		"prettier/prettier": [
+			"error",
+			{
+				"tabWidth": 2,
+				"useTabs": true,
+				"printWidth": 80,
+				"semi": true,
+				"trailingComma": "es5",
+				"singleQuote": true,
+				"endOfLine": "lf"
+			}
+		],
+		"react/react-in-jsx-scope": "off",
+		"react/jsx-props-no-spreading": "off",
+		"@typescript-eslint/no-explicit-any": "off",
+		"react/require-default-props": [
+			"error",
+			{
+				"ignoreFunctionalComponents": true
+			}
+		]
+	},
+	"settings": {
+		"import/resolver": {
+			"node": {
+				"paths": ["src"]
+			}
+		}
+	}
+}

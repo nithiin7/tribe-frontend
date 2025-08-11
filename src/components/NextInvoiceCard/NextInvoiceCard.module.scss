@@ -1,0 +1,47 @@
+@use 'src/styles/shared/mixins' as *;
+@use 'src/styles/shared/variables' as *;
+
+.NextInvoiceCard {
+	:global {
+		padding: 25px 30px;
+		border: 1px solid var(--color-secondary);
+		background-color: var(--color-secondary);
+		border-radius: 12px;
+		display: flex;
+		justify-content: space-between;
+		flex-direction: column;
+		gap: 20px;
+		flex-basis: 30%;
+		.NextInvoice__header {
+			h3 {
+				font-weight: 600;
+				font-size: 20px;
+				color: var(--font-color);
+				margin-bottom: 6px;
+			}
+			.NextInvoice__price {
+				font-weight: 600;
+				font-size: 38px;
+			}
+		}
+		.NextInvoice__container {
+			.NextInvoice__details {
+				font-size: 16px;
+				font-weight: 600;
+				color: var(--font-color);
+				span {
+					font-weight: 600;
+					font-size: 20px;
+					color: var(--color-black);
+					margin-bottom: 15px;
+					margin-left: 5px;
+				}
+			}
+		}
+	}
+}
+
+.NextInvoiceCard__default {
+	:global {
+	}
+}

@@ -1,0 +1,96 @@
+@use 'src/styles/shared/mixins' as *;
+@use 'src/styles/shared/variables' as *;
+
+.ChatCard {
+	:global {
+		.ChatCard__container {
+			transition: all ease-in 0.2s;
+			padding: 8px 5px;
+			border-radius: 10px;
+			cursor: pointer;
+			margin-top: 12px;
+			width: 230px;
+			display: flex;
+			flex-direction: row;
+			justify-content: space-between;
+			&--active {
+				background-color: var(--color-white);
+			}
+			&:hover {
+				background-color: var(--color-white);
+			}
+		}
+		.ChatCard__user {
+			display: flex;
+			flex-direction: row;
+			gap: 10px;
+		}
+		.ChatCard__column {
+			text-align: end;
+		}
+		.ChatCard__img {
+			position: relative;
+			img {
+				border-radius: 100%;
+				height: 50px;
+				width: 50px;
+			}
+			.ChatCard__status {
+				position: absolute;
+				bottom: 3px;
+				right: 4px;
+				height: 10px;
+				width: 10px;
+				border-radius: 100%;
+				z-index: 99;
+				background-color: var(--font-color);
+				&--active {
+					background-color: green;
+				}
+			}
+		}
+		.ChatCard__Details {
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			font-weight: 600;
+			span {
+				display: inline-block;
+				margin-top: 2px;
+				font-weight: 400;
+				font-size: 12px;
+				font-style: italic;
+				color: var(--font-color);
+			}
+		}
+		.ChatCard__preview {
+			font-weight: 400;
+			font-size: 12px;
+			margin-top: 5px;
+		}
+		.ChatCard__unread {
+			display: inline-block;
+			text-align: center;
+			padding: 4px;
+			background-color: red;
+			border-radius: 100%;
+			height: 20px;
+			width: 20px;
+			font-size: 10px;
+			color: var(--color-white);
+			font-weight: 500;
+			margin-top: 5px;
+			margin-left: 5px;
+		}
+		.ChatCard__time {
+			font-size: 11px;
+			margin-bottom: 5px;
+			width: 55px;
+		}
+	}
+}
+
+.ChatCard__default {
+	:global {
+	}
+}

@@ -1,0 +1,23 @@
+@use 'src/styles/shared/mixins' as *;
+@use 'src/styles/shared/variables' as *;
+
+.NoticeDetailsModal {
+	:global {
+		padding: 10px;
+		.NoticeDetails__header {
+			display: flex;
+			justify-content: center;
+			align-items: center;
+		}
+		.NoticeDetails__container {
+			margin-top: 10px;
+			color: var(--font-color);
+			font-size: 16px;
+		}
+	}
+}
+
+.NoticeDetailsModal__default {
+	:global {
+	}
+}
