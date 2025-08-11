@@ -19,16 +19,16 @@ const TextInput = React.forwardRef(
 	(props: Props, ref: Ref<HTMLInputElement>) => {
 		const {
 			name,
-			variant,
-			className,
-			label,
+			variant = '',
+			className = '',
+			label = '',
 			placeholder,
 			type,
-			value,
-			onChange,
-			onBlur,
-			disabled,
-			errors,
+			value = '',
+			onChange = () => {},
+			onBlur = () => {},
+			disabled = false,
+			errors = [],
 		} = props;
 
 		return (
@@ -65,16 +65,5 @@ const TextInput = React.forwardRef(
 );
 
 TextInput.displayName = 'TextInput';
-
-TextInput.defaultProps = {
-	className: '',
-	variant: '',
-	label: '',
-	value: '',
-	onChange: () => {},
-	onBlur: () => {},
-	disabled: false,
-	errors: [],
-};
 
 export default TextInput;

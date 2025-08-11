@@ -1,16 +1,16 @@
+import { apartmentSchema } from '@helpers/validations';
+import { yupResolver } from '@hookform/resolvers/yup';
+import { bindActionCreators } from '@reduxjs/toolkit';
+import * as apartmentActions from '@store/apartment/actions';
+import { useAppDispatch } from '@store/hooks';
 import { useState } from 'react';
 import { Controller, SubmitHandler, useForm } from 'react-hook-form';
-import { yupResolver } from '@hookform/resolvers/yup';
 import toast from 'react-hot-toast';
-import * as apartmentActions from '@store/apartment/actions';
-import { bindActionCreators } from '@reduxjs/toolkit';
-import { useAppDispatch } from '@store/hooks';
 import { ApartmentInputs } from 'types/inputs';
-import { apartmentSchema } from '@helpers/validations';
 
+import Button from '@components/utils/Button';
 import Modal from '@components/utils/Modal';
 import TextInput from '@components/utils/TextInput';
-import Button from '@components/utils/Button';
 import styles from './CreateApartmentModal.module.scss';
 
 interface Props {
@@ -95,7 +95,9 @@ const CreateApartmentModal = (props: Props) => {
 									label="Floor*"
 									placeholder="Enter Floor"
 									errors={
-										errors?.floor?.message ? [errors.floor.message] : undefined
+										errors?.floor?.message
+											? [String(errors.floor.message)]
+											: undefined
 									}
 								/>
 							)}
@@ -111,7 +113,7 @@ const CreateApartmentModal = (props: Props) => {
 									placeholder="Enter Apartment Number"
 									errors={
 										errors?.apartmentNumber?.message
-											? [errors.apartmentNumber.message]
+											? [String(errors.apartmentNumber.message)]
 											: undefined
 									}
 								/>

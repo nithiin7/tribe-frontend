@@ -1,20 +1,10 @@
 'use client';
-import { MutatingDots } from 'react-loader-spinner';
+import { DotLoader } from 'react-spinners';
 
 export default function Loading() {
 	return (
 		<div className="Loader__container">
-			<MutatingDots
-				visible={true}
-				height="100"
-				width="100"
-				color="var(--color-black)"
-				secondaryColor="var(--color-black)"
-				radius="12.5"
-				ariaLabel="mutating-dots-loading"
-				wrapperStyle={{}}
-				wrapperClass=""
-			/>
+			<DotLoader color="var(--color-black)" loading={true} size={100} />
 		</div>
 	);
 }
